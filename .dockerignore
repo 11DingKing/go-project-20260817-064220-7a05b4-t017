@@ -1,0 +1,12 @@
+# Build artifacts and VCS noise that should not enter the build context.
+.git/
+.gitignore
+*.test
+*.out
+out/
+state.json
+Dockerfile
+.dockerignore
+README.md
+examples/
+testdata/

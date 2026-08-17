@@ -1,0 +1,6 @@
+order_no	date	type	store_id	channel	grade	old_weight	new_weight	bar_weight	unit_price	work_fee_rate	loss_rate	tax_category	recorded_amount	price_lock_date
+TR-1001	2026-08-17	tradein	S01	store	AU999	10.0000	12.0000	0				standard	1902.4115	
+BR-2001	2026-08-17	bar	S02	bank	AU9999	0	0	20.0000	761.00	15.00	0.003	standard	17537.60	2026-08-17
+TR-1002	2026-08-17	tradein	S01	store	AU999	8.0000	10.0000	0				standard	100.00	
+TR-1003	2026-08-17	tradein	S01	store	AU999	8.0000	10.0000	0	999.00			standard	2438.4948	
+TR-1001	2026-08-17	tradein	S01	store	AU999	10.0000	12.0000	0				standard	1902.4115	

@@ -1,0 +1,14 @@
+{
+  "prices": {
+    "2026-08-17": {
+      "AU999":  {"open": "750.00", "close": "751.00", "min": "748.00", "max": "754.00"},
+      "AU9999": {"open": "760.00", "close": "761.00", "min": "758.00", "max": "764.00"}
+    }
+  },
+  "loss_rates": {"AU999": "0.005", "AU9999": "0.003"},
+  "work_fee":   {"AU999": "12.00", "AU9999": "15.00"},
+  "tax_rates":  {"standard": "0.13", "reduced": "0.09", "exempt": "0"},
+  "default_tax": "standard",
+  "price_tolerance": "0.50",
+  "amount_tolerance": "0.01"
+}
